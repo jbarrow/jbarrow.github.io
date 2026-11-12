@@ -1544,14 +1544,15 @@ details.updates-block:not([open]) .updates-block-meta::after { content: '+'; }
   padding: 8px 14px;
   font-family: var(--font-mono);
   font-size: 12px;
-  color: var(--paper);
-  background: var(--ink);
-  border: 1px solid var(--ink);
+  font-weight: 500;
+  color: #fff;
+  background: var(--accent);
+  border: 1px solid var(--accent);
   border-radius: 4px;
   cursor: pointer;
 }
 
-.subscribe button:hover { background: var(--accent); border-color: var(--accent); }
+.subscribe button:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
 .subscribe button:disabled { opacity: 0.5; cursor: default; }
 
 .subscribe-status {
@@ -1565,6 +1566,49 @@ details.updates-block:not([open]) .updates-block-meta::after { content: '+'; }
 .subscribe-status.is-error { color: #b91c1c; }
 
 .subscribe--page { margin-top: 32px; }
+
+/* Homepage signup card, above the latest updates. */
+.home-subscribe {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 32px 0;
+}
+
+.subscribe--hero {
+  margin: 0;
+  padding: 18px 22px 2px 27px;
+  background: rgba(15, 84, 153, 0.06);
+  border: 1px solid rgba(15, 84, 153, 0.15);
+  border-left: none;
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 340px);
+  column-gap: 24px;
+  align-items: center;
+}
+
+/* Stripe as its own element: a thick border-left would meet the 1px
+ * top/bottom borders with a mitred (slanted) corner. */
+.subscribe--hero::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: -1px;
+  bottom: -1px;
+  width: 5px;
+  background: var(--accent-hover);
+}
+
+.subscribe--hero .subscribe-blurb { margin: 0; font-size: 15px; color: var(--ink); }
+.subscribe--hero .subscribe-row { max-width: none; }
+.subscribe--hero .subscribe-status { grid-column: 2; }
+
+@media (max-width: 640px) {
+  .home-subscribe { padding-top: 28px; }
+  .subscribe--hero { grid-template-columns: minmax(0, 1fr); padding: 16px 18px 2px 23px; }
+  .subscribe--hero .subscribe-blurb { margin-bottom: 12px; }
+  .subscribe--hero .subscribe-status { grid-column: 1; }
+}
 
 /* Slide-in prompt on long posts and field notes. */
 .subscribe-popup {

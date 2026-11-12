@@ -162,7 +162,7 @@
           }
           form.reset();
           status.classList.add('is-ok');
-          status.textContent = 'Thanks! Check your inbox to confirm.';
+          status.textContent = 'Thanks! Check your inbox and click the link to confirm your subscription.';
           store('subscribe-done', '1');
           const popup = form.closest('.subscribe-popup');
           if (popup) setTimeout(() => closePopup(popup), 2500);
