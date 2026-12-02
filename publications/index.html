@@ -32,6 +32,9 @@
 
 
 
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../static/css/theme.css?v=fc0e9016">
+
   <script>
     (function () {
       var h = window.location.hostname;
@@ -80,6 +83,8 @@
     <h2>My Favorite Papers</h2>
 <p><strong><a href="https://wacv.thecvf.com/virtual/2026/poster/636">CommonForms: A Large, Diverse Dataset for Form Field Detection</a></strong> — WACV, 2026. A dataset and models for <strong>automatically detecting form fields from PDFs</strong>. The Python package is downloaded thousands of times a month.
 <br /><a href="#" onclick="copyBib(event, 'commonforms')">[copy bibtex]</a> <a href="https://huggingface.co/datasets/jbarrow/CommonForms" target="_blank">[Data]</a> <a href="https://github.com/jbarrow/commonforms" target="_blank">[Code]</a></p>
+<p><strong><a href="https://arxiv.org/abs/2606.19334">Freeing the Law with LOCUS: A Local Ordinance Corpus for the United States</a></strong> — arXiv, 2026. A corpus of <strong>local laws from over 9,000 U.S. cities and counties</strong>, OCR&rsquo;d and harmonized to the county level.
+<br /><a href="#" onclick="copyBib(event, 'locus')">[copy bibtex]</a> <a href="https://huggingface.co/datasets/LocalLaws/LOCUS-v1" target="_blank">[Data]</a></p>
 <p><strong><a href="https://aclanthology.org/2021.acl-long.126/">Syntopical Graphs for Computational Argumentation Tasks</a></strong> — ACL, 2021. Building claim-relation graphs to improve corpus understanding, inspired by Mortimer Adler&rsquo;s Syntopical Reading. 
 <br /><a href="#" onclick="copyBib(event, 'syntopical')">[copy bibtex]</a></p>
 <p><strong><a href="https://aclanthology.org/2020.acl-main.29/">A Joint Model for Document Segmentation and Segment Labeling</a></strong> — ACL, 2020. Learning to segment documents (back when LSTMs were still cool).
@@ -124,10 +129,20 @@
 I do my best.
 If you&rsquo;re interested in me speaking somewhere, <a href="../about">reach out</a>!</p>
 <ul>
+<li><strong><a href="https://www.youtube.com/watch?v=g8syY8lqRhc">VLM OCR for Hard Documents</a></strong> — with Isaac Flath, 2026.</li>
+<li><strong><a href="https://www.youtube.com/watch?v=mSdmMdpfHpI">How to Choose an OCR Model</a></strong> — with Hamel Husain, 2026.</li>
 <li><strong><a href="https://www.youtube.com/watch?v=s1lJ3Vr9vrI">CommonForms @ WACV</a></strong> — 2026.</li>
 <li><strong><a href="https://www.youtube.com/watch?v=2M35wECqpS0">CommonForms @ Voxel51</a></strong> — 2025.</li>
 <li><strong><a href="https://aclanthology.org/2021.acl-long.126.mp4">Syntopical Graphs @ ACL</a></strong> — 2021.</li>
 <li><strong><a href="https://slideslive.com/38929073/a-joint-model-for-document-segmentation-and-segment-labeling">S-LSTM @ ACL</a></strong> — 2020.</li>
+</ul>
+<p>Weekly paper discussions with <a href="https://isaacflath.com/podcast">Isaac Flath</a>:</p>
+<ul>
+<li><strong><a href="https://www.youtube.com/watch?v=duxe-tPv6Xo">Building Perplexity Decider</a></strong> — with Antoine Chaffin, 2026.</li>
+<li><strong><a href="https://www.youtube.com/watch?v=KZIVydFpZNM">Unit Test Benchmarks</a></strong> — 2026.</li>
+<li><strong><a href="https://www.youtube.com/watch?v=stILL1REql0">Why is Speculative Decoding Fast?</a></strong> — 2026.</li>
+<li><strong><a href="https://www.youtube.com/watch?v=oLKAkd8xw6Y">Decision Models: Inside Perplexity Decider</a></strong> — 2026.</li>
+<li><strong><a href="https://www.youtube.com/watch?v=2hZuNNRv7wY">Document Layout with PP-DocLayoutV3</a></strong> — 2026.</li>
 </ul>
 <p>I&rsquo;ve given lots of unrecorded talks and lectures on:</p>
 <ul>
@@ -278,6 +293,12 @@ const bibs = {
   booktitle={Proceedings of the 11th International Workshop on Semantic Evaluation (SemEval-2017)},
   pages={180--184},
   year={2017}
+}`,
+  locus: `@article{peskoff2026locus,
+  title={Freeing the Law with LOCUS: A Local Ordinance Corpus for the United States},
+  author={Peskoff, Denis and Barrow, Joe and Vu, Christopher and Davenport, Diag},
+  journal={arXiv preprint arXiv:2606.19334},
+  year={2026}
 }`,
   safe_passage: `@article{barrow2025safepassage,
   title={SafePassage: High-Fidelity Information Extraction with Black Box LLMs},
